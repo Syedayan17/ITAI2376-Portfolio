@@ -1,0 +1,17 @@
+{
+  "arms": {
+    "short": {
+      "k": 3,
+      "style": "concise bullet summary with inline links",
+      "q": 0.5,
+      "n": 1
+    },
+    "detailed": {
+      "k": 5,
+      "style": "structured research brief with citations",
+      "q": 0.7833,
+      "n": 3
+    }
+  },
+  "last_arm": "detailed"
+}
